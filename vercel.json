@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/stock-data.js": {
+      "maxDuration": 15
+    }
+  }
+}
