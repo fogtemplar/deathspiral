@@ -1144,7 +1144,8 @@
         };
 
         fetchAllStockPrices();
-        const stockInterval = setInterval(fetchAllStockPrices, 60000);
+        // 기업 보유량은 자주 변하지 않으므로 불필요한 Serverless 호출을 줄인다.
+        const stockInterval = setInterval(fetchAllStockPrices, 12 * 60 * 60 * 1000);
         return () => clearInterval(stockInterval);
       }, []);
 
